@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Portfolio</title>
+
+    <style>
+       body {
+    font-family: Arial;
+    margin: 20px;
+
+    background-image: url("./images/Lavender\ Circuit\ Wave\ Background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+        header {
+           
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #s{
+          color:rgb(11, 11, 11);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: rgb(69, 16, 203);
+            margin: 10px;
+        }
+
+
+       .banner {
+    height: 250px;
+    background-image: url("./images/banner.png");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 70px;
+    box-sizing: border-box;
+}
+
+   
+        .about {
+            display: flex;
+            gap: 50px;
+            margin: 30px;
+        }
+        .photo {
+    width: 180px;
+    height: 220px;
+    border: 1px solid black;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+       
+        .contact {
+            margin-top: 30px;
+        }
+
+        .contact p {
+            display: inline-block;
+            border: 1px solid black;
+            padding: 12px;
+            margin-right: 10px;
+        }
+
+     
+        footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+        <h2 id="s">Vaki Khan</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+
+    <section class="banner" id="home">
+        <h1>Welcome to My Website</h1>
+        <p>My Personal Portfolio</p>
+    </section>
+
+
+  
+    <section class="about" id="about">
+
+        <div class="photo">
+            <img src="./images/Centered Portrait on Transparent Background.png" alt="my photo">
+            
+        </div>
+
+        <div>
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Vaki Khan.
+                I am a second year engineering student
+                studying Artificial Intelligence and
+                Data Science at MET BKC Nashik.
+            </p>
+
+            <p>
+                I am interested in technology,
+                programming and learning new skills.
+            </p>
+        </div>
+
+    </section>
+
+
+  
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p><a href="tel:9021982180">Call Me</a></p>
+
+        <p><a href="mailto:vaki.vk4017@gmail.com">Email Me</a></p>
+
+        <p><a href="https://www.google.co.in/maps/place/MET+BKC+Hostel/@20.0304205,73.8330204,17z/data=!3m1!4b1!4m6!3m5!1s0x3bddeb0066fdddfb:0x3c35347172eda0d5!8m2!3d20.0304155!4d73.8355953!16s%2Fg%2F11xtldy08d?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D">address</a></p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Vaki Khan</p>
+    </footer>
+
+</body>
+</html>
